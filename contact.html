@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Legend Hussaini Technologies</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+
+    <header class="navbar">
+       <nav class="navbar">
+
+            <a href="index.html" class="brand">
+                <span class="brand-mark">LH</span>
+                <span class="brand-name">
+                    <strong>LEGEND HUSSAINI</strong>
+                    <small>TECHNOLOGIES</small>
+                </span>
+            </a>
+
+            <input type="checkbox" id="menu-toggle">
+
+            <label for="menu-toggle" class="menu-icon">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <ul class="nav-links">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="services.html">SERVICES</a></li>
+                <li><a href="projects.html">WORK</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="contact.html" class="active">CONTACT</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main class="contact-page">
+
+        <section class="contact-hero">
+            <span class="section-tag">LET'S CONNECT</span>
+            <h1>Have a Project in Mind?<br><span>Let's Build It.</span></h1>
+            <p>
+                Have an idea, a business challenge, or a project you'd
+                like to bring to life? Let's talk about it.
+            </p>
+        </section>
+
+        <section class="contact-container">
+
+            <div class="contact-info glass-card">
+                <span class="section-tag">GET IN TOUCH</span>
+                <h2>Let's create something meaningful.</h2>
+                <p>
+                    Whether you need a website, a custom software solution,
+                    or creative digital production, we're ready to hear
+                    about your vision.
+                </p>
+
+                <div class="contact-highlight">
+                    <div class="contact-icon">✦</div>
+                    <div>
+                        <h3>Have an idea?</h3>
+                        <p>Tell us what you're planning. We'll explore how
+                        technology can help bring it to life.</p>
+                    </div>
+                </div>
+
+                <div class="contact-highlight">
+                    <div class="contact-icon">↗</div>
+                    <div>
+                        <h3>Ready to collaborate?</h3>
+                        <p>Let's discuss your goals, requirements, and
+                        the next steps for your project.</p>
+                    </div>
+                </div>
+
+                <div class="contact-brand">
+                    <span>LH</span>
+                    <p>LEGEND HUSSAINI TECHNOLOGIES</p>
+                </div>
+            </div>
+
+            <div class="contact-form-card glass-card">
+                <span class="section-tag">START A CONVERSATION</span>
+                <h2>Tell us about your project.</h2>
+
+               
+<form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+
+    <input type="hidden" name="form-name" value="contact">
+
+    <p hidden>
+        <label>
+            Don't fill this out:
+            <input name="bot-field">
+        </label>
+    </p>
+
+    <div class="form-row">
+        <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name"
+                placeholder="Enter your name" required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email"
+                placeholder="Enter your email" required>
+        </div>
+    </div>
+
+    <div class="form-group">
+        <label for="service">What do you need?</label>
+        <select id="service" name="service" required>
+            <option value="" disabled selected>Select a service</option>
+            <option value="Website Development">Website Development</option>
+            <option value="Software & Web Applications">Software & Web Applications</option>
+            <option value="Creative Production">Creative Production</option>
+            <option value="Something Else">Something Else</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label for="message">Project Details</label>
+        <textarea id="message" name="message" rows="6"
+            placeholder="Tell us a little about your idea..."
+            required></textarea>
+    </div>
+
+    <button type="submit" class="contact-submit">
+        Send Message <span>↗</span>
+    </button>
+
+    <p class="form-note">
+        Your project journey starts with a conversation.
+    </p>
+
+</form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="contact-footer">
+        <p>© 2026 Legend Hussaini Technologies. All rights reserved.</p>
+        <p>Building Digital. Creating Impact.</p>
+    </footer>
+
+</body>
+</html>
