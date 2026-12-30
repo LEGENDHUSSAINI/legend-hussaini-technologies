@@ -357,6 +357,105 @@
 }
 
 
+/* ENDERSKINS PREVIEW */
+
+.enderskins-preview {
+    background: linear-gradient(135deg, #20143c, #512b78, #8b4db2);
+}
+
+.enderskins-mock {
+    width: 78%;
+    height: 76%;
+    padding: 14px;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,.15);
+    border-radius: 14px;
+    background: #171124;
+    color: white;
+    box-shadow: 0 18px 35px rgba(20,10,40,.3);
+    transform: rotate(-2deg);
+}
+
+.enderskins-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.enderskins-header span span {
+    color: #b98aff;
+}
+
+.enderskins-header small {
+    color: #a99dbb;
+    font-size: 6px;
+    letter-spacing: 1px;
+}
+
+.enderskins-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 65%;
+    padding: 10px 5px;
+}
+
+.enderskins-text small {
+    color: #b98aff;
+    font-size: 7px;
+    letter-spacing: 2px;
+}
+
+.enderskins-text h3 {
+    margin-top: 8px;
+    font-size: clamp(20px, 2.5vw, 30px);
+    line-height: 1;
+}
+
+.enderskins-text p {
+    margin-top: 10px;
+    color: #a99dbb;
+    font-size: 6px;
+    letter-spacing: 1px;
+}
+
+.enderskins-character {
+    display: grid;
+    place-items: center;
+    width: 65px;
+    height: 75px;
+    border: 1px solid rgba(185,138,255,.4);
+    border-radius: 12px;
+    background: linear-gradient(145deg, #7546a5, #302047);
+    color: #e4ccff;
+    font-size: 45px;
+    box-shadow: 0 0 25px rgba(150,90,230,.2);
+}
+
+.enderskins-bottom {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.enderskins-bottom span {
+    margin-right: auto;
+    color: #a99dbb;
+    font-size: 6px;
+    letter-spacing: 1px;
+}
+
+.enderskins-bottom i {
+    width: 22px;
+    height: 12px;
+    border-radius: 3px;
+    background: linear-gradient(135deg, #7546a5, #b98aff);
+}
+
+
 /* PROJECT DETAILS */
 
 .work-info {
